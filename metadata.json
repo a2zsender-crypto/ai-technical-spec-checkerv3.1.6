@@ -1,0 +1,6 @@
+{
+  "name": "AI Technical Spec Checker",
+  "description": "Phần mềm tự động đối chiếu, so sánh thông số kỹ thuật giữa catalogue sản phẩm và tuyên bố đáp ứng (E-HSMT) sử dụng trí tuệ nhân tạo Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
